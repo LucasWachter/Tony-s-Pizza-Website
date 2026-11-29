@@ -1,0 +1,15 @@
+footer {
+    background-color: var(--background_header_footer);
+    border: var(--standart_border);
+}
+
+#container_footer {
+    display: flex;
+    flex-direction: row;
+    gap: 32%;
+    padding: 10px 25px;
+}
+
+p {
+    font-family: var(--main_font_family);
+}
