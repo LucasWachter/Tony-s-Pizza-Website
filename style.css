@@ -1,5 +1,6 @@
 :root{
     --main_font_family: arial, sans-serif;
+    --background_header_footer: rgb(158, 195, 245);
 }
 
 body{
