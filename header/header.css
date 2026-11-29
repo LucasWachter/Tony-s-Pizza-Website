@@ -2,6 +2,7 @@ header {
     display: flex;
     align-items: center;
     justify-content: center;
+    font-family: var(--main_font_family);
 }
 
 section {
@@ -10,23 +11,26 @@ section {
     display: flex;
     flex-direction: row;
     align-self: center;
-    padding: 25px 25px;
+    padding: 25px 10px;
     background-color: rgb(158, 195, 245);
 }
 
-div {
+#container_buttons_row_header {
     margin-left: auto;
     display: flex;
     flex-direction: row;
     gap: 20px;
+    margin-right: 15px;
 }
 
 #title-header {
     text-decoration: none;
     color: rgb(0, 0, 0);
-    font-size: 22px;
+    font-size: 20px;
 }
 
 a {
-    font-size: 19px;
+    font-size: 18px;
+    text-decoration: underline 2px;
+    color: rgb(31, 101, 163)
 }
