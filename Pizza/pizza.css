@@ -1,0 +1,178 @@
+@font-face {
+    font-family: "Balsamiq Sans";
+    src: url("assets/balsamiq-sans-regular.ttf") format("truetype");
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Balsamiq Sans";
+    src: url("assets/balsamiq-sans-italic.ttf") format("truetype");
+    font-style: italic;
+    font-display: swap;
+}
+
+:root {
+    --link-color: #1f65a3;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    min-height: 100dvh;
+    margin: 0;
+    color: #101010;
+    background: #fff;
+    font: 16px/1.25 var(--main_font_family);
+}
+
+h1, h2, p, blockquote { margin: 0; }
+a { color: var(--link-color); }
+button { font: inherit; cursor: pointer; }
+[hidden] { display: none !important; }
+
+:focus-visible {
+    outline: 3px solid var(--link-color);
+    outline-offset: 3px;
+}
+
+#container_footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 16px;
+    padding: 10px clamp(12px, 3vw, 25px);
+    border: 0;
+}
+
+#tiny-text-footer {
+    font-style: italic;
+}
+
+main {
+    flex: 1;
+    min-height: 410px;
+    border-inline: var(--standart_border);
+    padding: 5px 0 9px;
+}
+
+h1 {
+    font-size: clamp(1.9rem, 4.4vw, 2.25rem);
+    font-weight: 400;
+    line-height: 1.12;
+    letter-spacing: .35px;
+    text-align: center;
+    margin: 3px 12px 0;
+}
+.menu-item img { display: block; width: 100%; }
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px clamp(15px, 3.8vw, 42px);
+    max-width: 1200px;
+    margin: 30px auto 0;
+    padding-inline: clamp(16px, 3vw, 30px);
+}
+
+.pizza-page { padding-top: 0; }
+.pizza-page .menu-grid { margin-top: 3px; }
+
+@media (min-width: 641px) {
+    .pizza-page .menu-grid { row-gap: 8px; }
+
+    .pizza-page .ingredients {
+        font-size: clamp(.47rem, .86vw, .65rem);
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+}
+
+.menu-item img {
+    aspect-ratio: 1.21;
+    object-fit: fill;
+}
+
+
+.menu-item h2 {
+    margin-top: 9px;
+    font-size: clamp(.75rem, 1.54vw, .95rem);
+    font-weight: 400;
+}
+
+.ingredients {
+    margin-top: 4px;
+    font-size: clamp(.56rem, 1vw, .72rem);
+}
+
+.item-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 4px;
+    font-size: clamp(.75rem, 1.55vw, .95rem);
+}
+
+.menu-item .ingredients + .item-controls { margin-top: 8px; }
+.item-controls h2 { margin-top: 0; }
+.price { margin-left: auto; white-space: nowrap; }
+
+.add-to-cart {
+    flex: 0 0 23px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+}
+
+.add-to-cart svg { display: block; width: 23px; height: 23px; }
+
+.cart-notice {
+    position: fixed;
+    z-index: 1;
+    right: 12px;
+    bottom: 12px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    max-width: calc(100% - 24px);
+    padding: 10px 14px;
+    border: var(--standart_border);
+    background: var(--background_header_footer);
+}
+
+@media (min-width: 1000px) {
+    h1 { margin-top: 8px; }
+    .pizza-page { min-height: 450px; }
+}
+
+@media (max-width: 640px) {
+    header > section {
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 12px;
+    }
+
+    #container_buttons_row_header {
+        flex-wrap: wrap;
+        gap: 6px 14px;
+        margin: 0;
+    }
+
+    #container_buttons_row_header a { font-size: 14px; }
+
+    #container_footer { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    #container_footer p { font-size: 13px; }
+    #tiny-text-footer { order: 1; grid-column: 1 / -1; }
+
+    main { min-height: 0; padding-bottom: 18px; }
+    .menu-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 12px; margin-top: 16px; }
+    .pizza-page .menu-grid { margin-top: 12px; }
+    .menu-item h2, .item-controls { font-size: 14px; }
+    .item-controls { gap: 4px; }
+    .ingredients { font-size: 12px; }
+    .add-to-cart { min-width: 28px; min-height: 32px; }
+}
