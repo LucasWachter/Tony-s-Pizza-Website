@@ -1,5 +1,6 @@
+@import url("https://fonts.googleapis.com/css2?family=Balsamiq+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap");
 :root{
-    --main_font_family: ;
+    --main_font_family: "Balsamiq Sans", "Comic Sans MS", cursive;
     --background_header_footer: rgb(158, 195, 245);
     --standart_border: 3px solid rgb(0, 0, 0);
 }

@@ -7,9 +7,17 @@ footer {
     display: flex;
     flex-direction: row;
     gap: 32%;
-    padding: 10px 25px;
+    padding: 0 25px;
 }
 
 p {
     font-family: var(--main_font_family);
+}
+
+.text-footer {
+    font-size: 16px;
+}
+
+#tiny-text-footer {
+    font-size: 15px;
 }
