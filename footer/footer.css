@@ -6,7 +6,7 @@ footer {
 #container_footer {
     display: flex;
     flex-direction: row;
-    gap: 32%;
+    gap: 33%;
     padding: 0 25px;
 }
 
@@ -19,5 +19,5 @@ p {
 }
 
 #tiny-text-footer {
-    font-size: 15px;
+    font-size: 14px;
 }
